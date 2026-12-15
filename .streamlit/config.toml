@@ -1,0 +1,6 @@
+[server]
+# Open the app in the browser on start-up.
+headless = false
+
+[browser]
+gatherUsageStats = false

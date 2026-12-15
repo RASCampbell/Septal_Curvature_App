@@ -1,0 +1,6 @@
+streamlit==1.65.0
+streamlit-image-coordinates==0.4.1
+numpy==2.2.6
+nibabel==5.4.2
+matplotlib==3.10.9
+pillow==11.3.0

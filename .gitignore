@@ -1,0 +1,26 @@
+*pycache*
+data/
+results
+plots/
+models/
+cache/
+*csv
+*gif
+*png
+roundel
+dist
+build
+installer 
+pyinstall
+*.exe
+.venv
+CLAUDE.md
+*.sqlite
+PH_xMR_SAXs_new
+*.ipynb
+
+# Imaging data and annotation outputs (patient data: never commit)
+*.nii
+*.nii.gz
+septal_annotations/
+.DS_Store
